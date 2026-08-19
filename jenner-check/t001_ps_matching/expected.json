@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-19T13:26:00Z",
+  "_captured_run_id": "r_b6dd3dbf473e4811b0f7d696c1a100dd",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote DB (40 rows, 12 columns).",
+    "NOTE: PROC PRINT completed: 10 observations printed, 12 variables",
+    "NOTE: PROC PSMATCH ASSESS plot written to: ./ods_output/psmatch_assess_stddiff.svg",
+    "NOTE: PSMATCH OUTPUT dataset out1 written.",
+    "NOTE: Exported 26 rows to ./out1.csv."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

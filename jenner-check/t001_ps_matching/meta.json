@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_ps_matching",
+  "source_file": "PS match code.sas",
+  "source_blob_sha": "250b7425a8b930ac707e184485db8f8a07c23b33",
+  "source_commit": "acd624f7e0a8c9903ae9eb83409f78ce0bca0692",
+  "notes": "Propensity-score-matching pipeline for a metabolic-syndrome/dietary-fiber/genotype association study (PROC LOGISTIC -> PROC PSMATCH -> PROC PSMATCH refined -> PROC LOGISTIC on matched output -> PROC EXPORT). Original PROC IMPORT read a local subject-level CSV not present in the repo (only a local OneDrive path is referenced) and PROC EXPORT wrote to a local OneDrive path; both were substituted: PROC IMPORT replaced with an inline DATALINES block of 40 synthetic rows matching the original column shape (SEX, AGE, metS, the five metS_* component flags, Fiberx, rs651821, rs662799), and PROC EXPORT redirected to a relative ./out1.csv. All PROC steps, options, CLASS/MODEL/PSMODEL/MATCH/ASSESS statements and variable roles are unchanged from source; only the third PSMATCH/LOGISTIC repetition (on rs651821/rs662799) was trimmed to keep the bundle focused on the Fiberx pipeline plus its one refinement step, which is representative of the full script's pattern."
+}

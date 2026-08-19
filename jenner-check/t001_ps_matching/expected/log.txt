@@ -1,0 +1,33 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA DB
+
+NOTE: Processing inline DATALINES (40 lines)
+
+NOTE: Read 40 rows from DATALINES.
+NOTE: Wrote DB (40 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=DB
+
+NOTE: PROC PRINT completed: 10 observations printed, 12 variables
+NOTE: PROC UNIVARIATE
+NOTE: PROC LOGISTIC data=DB
+
+NOTE: Using Python statsmodels.api.Logit version 0.14.6
+NOTE: PROC LOGISTIC completed. Results written to: ./ods_output/logistic_results.spec.json
+NOTE: PROC PSMATCH data=DB
+
+NOTE: PROC PSMATCH ASSESS plot written to: ./ods_output/psmatch_assess_stddiff.svg
+NOTE: PSMATCH OUTPUT dataset out1 written.
+NOTE: PROC PSMATCH data=DB
+
+NOTE: PROC PSMATCH ASSESS plot written to: ./ods_output/psmatch_assess_stddiff.svg
+NOTE: PSMATCH OUTPUT dataset out1 written.
+NOTE: PROC LOGISTIC data=out1
+
+NOTE: Using Python statsmodels.api.Logit version 0.14.6
+NOTE: PROC LOGISTIC completed. Results written to: ./ods_output/logistic_results.spec.json
+NOTE: PROC EXPORT data=out1 outfile=./out1.csv
+
+NOTE: Exported 26 rows to ./out1.csv.

@@ -1,0 +1,348 @@
+
+  Obs  id  sex  age  metS  metS_WC  metS_TG  metS_HDL  metS_BP  metS_GLU  Fiberx  rs651821  rs662799
+-----  --  ---  ---  ----  -------  -------  --------  -------  --------  ------  --------  --------
+    1   1    1   31     1        1        1         1        0         0       1         2         1
+    2   2    1   31     1        1        1         1        1         0       0         2         1
+    3   3    1   58     0        0        1         0        0         1       1         0         0
+    4   4    2   36     1        1        1         1        1         1       0         1         2
+    5   5    1   54     0        1        0         0        0         0       0         2         0
+    6   6    1   44     0        0        0         0        1         0       1         1         0
+    7   7    2   52     0        0        0         0        1         0       0         2         2
+    8   8    1   40     0        1        0         0        0         0       1         0         0
+    9   9    1   50     1        1        1         0        0         1       1         2         1
+   10  10    2   59     1        1        1         0        1         0       0         2         1
+
+... 30 more observations (showing 10 of 40)
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  metS
+
+                                                        Moments
+
+N                                 40    Sum Weights                       40
+Mean                        0.575000    Sum Observations           23.000000
+Std Deviation               0.500641    Variance                    0.250641
+Skewness                   -0.315385    Kurtosis                   -2.003398
+Uncorrected SS             23.000000    Corrected SS                9.775000
+Coeff Variation            87.067933    Std Error Mean              0.079158
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      0.575000  Std Deviation  0.500641
+Median    1.000000  Variance       0.250641
+Mode      1.000000  Range          1.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      0.000000
+1%          0.000000
+5%          0.000000
+10%         0.000000
+25% Q1      0.000000
+50% Median  1.000000
+75% Q3      1.000000
+90%         1.000000
+95%         1.000000
+99%         1.000000
+100% Max    1.000000
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+0.000000         3  1.000000        30
+0.000000         5  1.000000        32
+0.000000         6  1.000000        35
+0.000000         7  1.000000        38
+0.000000         8  1.000000        39
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  7.263932    Pr > |t|    <.0001
+                                    Sign           M      11.5    Pr >= |M|   <.0001
+                                    Signed Rank    S       138    Pr >= |S|   <.0001
+
+          The LOGISTIC Procedure           
+             Model Information             
+
+Data Set                   WORK.DB         
+Response Variable          metS            
+Number of Response Levels  2               
+Model                      binary logit    
+Optimization Technique     Fisher's scoring
+
+Number of Observations Read        40
+Number of Observations Used        40
+
+            Response Profile            
+    Probability modeled is metS='0'     
+
+Ordered Value  metS      Total Frequency
+-------------  --------  ---------------
+            1  0                      17
+            2  1                      23
+
+       Class Level Information        
+
+                     Design Variables
+Class     Value                       
+--------  --------  --------  --------
+rs651821  0                1         0
+          1                0         1
+          2               -1        -1
+rs662799  0                1         0
+          1                0         1
+          2               -1        -1
+Fiberx    0                1          
+          1               -1          
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+               Model Fit Statistics                
+
+Criterion  Intercept Only  Intercept and Covariates
+---------  --------------  ------------------------
+AIC                56.548                    41.361
+SC                 58.237                    51.495
+-2 Log L           54.548                    29.361
+
+      Testing Global Null Hypothesis: BETA=0      
+
+Test              Chi-Square        DF  Pr > ChiSq
+----------------  ----------  --------  ----------
+Likelihood Ratio     25.1869         5      0.0001
+Score                19.7171         5      0.0014
+Wald                 11.1913         5      0.0477
+
+                      Analysis of Maximum Likelihood Estimates                      
+
+Parameter                  DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+---------  --------  --------  --------  --------------  ---------------  ----------
+Intercept                   1   -0.6446          0.5370           1.4407      0.2300
+Fiberx     0                1   -1.4616          0.5128           8.1231      0.0044
+rs651821   0                1    1.0841          0.7387           2.1539      0.1422
+rs651821   1                1   -0.7651          0.7143           1.1472      0.2841
+rs662799   0                1    1.6517          0.7099           5.4133      0.0200
+rs662799   1                1   -2.2262          0.9498           5.4939      0.0191
+
+                   Odds Ratio Estimates                    
+
+                                 95% Wald Confidence Limits
+Effect           Point Estimate                            
+---------------  --------------  ------------  ------------
+Fiberx 0 vs 1             0.054         0.007         0.401
+rs651821 0 vs 2           4.068         0.398        41.576
+rs651821 1 vs 2           0.640         0.068         5.983
+rs662799 0 vs 2           2.936         0.355        24.263
+rs662799 1 vs 2           0.061         0.003         1.230
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant      90.3  Somers' D     0.821
+Percent Discordant       8.2  Gamma         0.834
+Percent Tied             1.5  Tau-a         0.412
+Pairs                    391  c             0.910
+
+
+                        The PSMATCH Procedure                         
+
+
+Standardized Mean Differences (Assessment)
+------------------------------------------------------------
+Variable                     Pre-Match       Post-Match
+Propensity Score (PS)             1.3239         0.0000
+Logit PS (LPS)                    1.3461         0.0034
+sex                              -0.4938         0.0000
+age                               0.1188        -0.5836
+metS_WC                          -0.5758         0.0000
+metS_TG                          -0.9511         0.0000
+metS_HDL                         -0.3666         0.0000
+metS_BP                          -0.2887        -0.2673
+metS_GLU                         -0.2721         0.3273
+
+Variable Information
+------------------------------------------------------------
+Variable                         Treated            Control
+                                 N     Mean         N     Mean
+sex                             18   1.2222    22   1.4545
+age                             18  47.8333    22  46.5455
+metS_WC                         18   0.5000    22   0.7727
+metS_TG                         18   0.3889    22   0.8182
+metS_HDL                        18   0.5000    22   0.6818
+metS_BP                         18   0.4444    22   0.5909
+metS_GLU                        18   0.2778    22   0.4091
+
+
+
+Data Information
+------------------------------------------------------------
+Data Set                  DB
+Treatment Variable        Fiberx
+Treated Level             1
+Observations              40
+Treated                   18
+Control                   22
+In Region                 40
+
+Matching Summary
+------------------------------------------------------------
+Method                    GREEDY
+Distance                  LPS
+Matches per Treated (k)   1
+Matched Pairs             7
+Matched Treated           7
+Matched Controls          7
+
+Propensity Score Summary
+------------------------------------------------------------
+N                         40
+Mean                      0.450000
+Min                       0.042378
+Max                       0.933356
+
+
+
+                        The PSMATCH Procedure                         
+
+
+Standardized Mean Differences (Assessment)
+------------------------------------------------------------
+Variable                     Pre-Match       Post-Match
+Propensity Score (PS)             0.9845         0.0174
+Logit PS (LPS)                    1.0294         0.0191
+sex                              -0.4938        -0.1884
+metS_WC                          -0.5758        -0.1559
+metS_HDL                         -0.3666         0.3077
+metS_GLU                         -0.2721         0.0000
+
+Variable Information
+------------------------------------------------------------
+Variable                         Treated            Control
+                                 N     Mean         N     Mean
+sex                             18   1.2222    22   1.4545
+metS_WC                         18   0.5000    22   0.7727
+metS_HDL                        18   0.5000    22   0.6818
+metS_GLU                        18   0.2778    22   0.4091
+
+
+
+Data Information
+------------------------------------------------------------
+Data Set                  DB
+Treatment Variable        Fiberx
+Treated Level             1
+Observations              40
+Treated                   18
+Control                   22
+In Region                 40
+
+Matching Summary
+------------------------------------------------------------
+Method                    GREEDY
+Distance                  LPS
+Matches per Treated (k)   1
+Matched Pairs             13
+Matched Treated           13
+Matched Controls          13
+
+Propensity Score Summary
+------------------------------------------------------------
+N                         40
+Mean                      0.450000
+Min                       0.062786
+Max                       0.901581
+
+
+          The LOGISTIC Procedure           
+             Model Information             
+
+Data Set                   WORK.OUT1       
+Response Variable          metS            
+Number of Response Levels  2               
+Model                      binary logit    
+Optimization Technique     Fisher's scoring
+
+Number of Observations Read        26
+Number of Observations Used        26
+
+            Response Profile            
+    Probability modeled is metS='0'     
+
+Ordered Value  metS      Total Frequency
+-------------  --------  ---------------
+            1  0                      13
+            2  1                      13
+
+       Class Level Information        
+
+                     Design Variables
+Class     Value                       
+--------  --------  --------  --------
+Fiberx    0                1          
+          1               -1          
+rs651821  0                1         0
+          1                0         1
+          2               -1        -1
+rs662799  0                1         0
+          1                0         1
+          2               -1        -1
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+               Model Fit Statistics                
+
+Criterion  Intercept Only  Intercept and Covariates
+---------  --------------  ------------------------
+AIC                38.044                    35.733
+SC                 39.302                    43.282
+-2 Log L           36.044                    23.733
+
+      Testing Global Null Hypothesis: BETA=0      
+
+Test              Chi-Square        DF  Pr > ChiSq
+----------------  ----------  --------  ----------
+Likelihood Ratio     12.3102         5      0.0308
+Score                10.3146         5      0.0668
+Wald                  6.7366         5      0.2410
+
+                      Analysis of Maximum Likelihood Estimates                      
+
+Parameter                  DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+---------  --------  --------  --------  --------------  ---------------  ----------
+Intercept                   1   -0.2415          0.6753           0.1279      0.7206
+Fiberx     0                1   -0.8706          0.5283           2.7157      0.0994
+rs651821   0                1    0.6248          0.8206           0.5797      0.4464
+rs651821   1                1   -0.1754          1.1042           0.0252      0.8738
+rs662799   0                1    1.4020          0.7099           3.9004      0.0483
+rs662799   1                1   -1.6969          0.8914           3.6237      0.0570
+
+                   Odds Ratio Estimates                    
+
+                                 95% Wald Confidence Limits
+Effect           Point Estimate                            
+---------------  --------------  ------------  ------------
+Fiberx 0 vs 1             0.175         0.022         1.391
+rs651821 0 vs 2           2.928         0.329        26.093
+rs651821 1 vs 2           1.315         0.047        36.672
+rs662799 0 vs 2           3.025         0.305        29.965
+rs662799 1 vs 2           0.136         0.007         2.565
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant      84.6  Somers' D     0.722
+Percent Discordant      12.4  Gamma         0.744
+Percent Tied             3.0  Tau-a         0.375
+Pairs                    169  c             0.861
+
